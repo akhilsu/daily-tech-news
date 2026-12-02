@@ -1,75 +1,75 @@
 {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "articles": [
         {
-            "title": "KAIST Catalyst Converts CO2, Produces Hydrogen From Water",
-            "description": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the",
-            "url": "https://www.miragenews.com/kaist-catalyst-converts-co2-produces-hydrogen-1786128/",
-            "image": "https://cdn1.miragenews.com/tmp_cache?cdn=images.unsplash.com%2Fphoto-1543286386-713bdd548da4%3Fixid%3DMnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8%26amp%3Bixlib%3Drb-1.2.1%26amp%3Bauto%3Dformat%26amp%3Bfit%3Dcrop%26amp%3Bw%3D750%26amp%3Bq%3D80",
-            "publishedAt": "2026-12-01T03:36:00Z"
+            "title": "Why Spara Built a Proactive AI Assistant for Sales Reps",
+            "description": "Spara CEO David Walker explains why Scout is proactive, why humans approve what goes out, and how sales leaders can drive AI adoption.",
+            "url": "https://cxtoday.com/why-spara-built-a-proactive-ai-assistant-for-sales-reps",
+            "image": "https://media.cxtoday.com/article-images/1796204699945-1ce84b1f-f9be-4e63-a8cb-6bac3612b9d0-Spara-CEO-David-Walker-sits-down-with-CX-Today.jpg",
+            "publishedAt": "2026-12-02T09:01:00Z"
         },
         {
-            "title": "Taylor Swift-Size Crowds Could Benefit From 6G Breakthroughs",
-            "description": "When nearly 96,000 fans packed into the Melbourne Cricket Ground in 2024 for a Taylor Swift concert, mobile networks came under enormous pressure as",
-            "url": "https://www.miragenews.com/taylor-swift-size-crowds-could-benefit-from-6g-1786123/",
-            "image": "https://cdn1.miragenews.com/tmp_cache?cdn=images.unsplash.com%2Fphoto-1588600878108-578307a3cc9d%3Fixid%3DMnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8%26amp%3Bixlib%3Drb-1.2.1%26amp%3Bauto%3Dformat%26amp%3Bfit%3Dcrop%26amp%3Bw%3D755%26amp%3Bq%3D80",
-            "publishedAt": "2026-12-01T03:33:00Z"
+            "title": "Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+            "description": "When using metered AI inference APIs, teams need to set a cost limit per interaction and a wait limit per response beforehand to fully control their architecture.",
+            "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/",
+            "image": "https://res.infoq.com/articles/mobile-ai-cost-latency-budgets/en/headerimage/mobile-ai-cost-latency-budgets-header-1795602642335.jpg",
+            "publishedAt": "2026-12-02T09:00:57Z"
         },
         {
-            "title": "Samsung Galaxy A18 5G certification reveals its charging speed",
-            "description": "Don't expect it to be any faster than its predecessor. Samsung launched the Galaxy A18 4G back in September, and its 5G sibling has been in the works for a...",
-            "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php",
-            "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-a18-5g-charging-speed-certification/-952x498w6/gsmarena_000.jpg",
-            "publishedAt": "2026-12-01T03:31:02Z"
+            "title": "Lego Is Finally Letting People Buy Extra Smart Bricks For $30 Each",
+            "description": "There\u2019s also a new $40 All-in-One Activator set that\u2019s not tied to Lego\u2019s existing Star Wars and Pokemon collabs.",
+            "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+            "image": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/l-intro-1796160963.jpg",
+            "publishedAt": "2026-12-02T09:00:00Z"
         },
         {
-            "title": "How to Reply to Social Media Messages from a Single Place",
-            "description": "Learn how to reply to social media messages from one place with Metricool Inbox, and let Flows send the replies to the questions you answer every week.",
-            "url": "https://metricool.com/reply-social-media-messages/",
-            "image": "https://metricool.com/wp-content/uploads/reply-to-social-media-messages.webp",
-            "publishedAt": "2026-12-01T03:13:26Z"
+            "title": "Bethesda's drool-worthy logo animation wins the heart of retro gamers",
+            "description": "That cyberpunk aesthetic is to die for.",
+            "url": "https://www.creativebloq.com/news/bethesdas-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers",
+            "image": "https://cdn.mos.cms.futurecdn.net/9idSMHJYnQaUHBszthB3ch-1920-80.jpg",
+            "publishedAt": "2026-12-02T09:00:00Z"
         },
         {
-            "title": "GPU prices in November: the monthly rise slowed",
-            "description": "Notebookcheck\u2019s summary of Hardware Unboxed\u2019s tracker put November GPU prices up 6%, or 7% without the RTX 5090\u2014slower than October, but still rising.",
-            "url": "https://www.neoteo.com/en/gpu-prices-rose-more-slowly-in-november-but-kept-climbing",
-            "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fgpu-prices-rose-more-slowly-in-november-but-kept-climbing",
-            "publishedAt": "2026-12-01T03:11:51Z"
+            "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
+            "description": "Classic game consoles once existed at a balance between performance and what the market could reasonably bear in terms of price point. They generally cost a fair whack, meaning you had to choose your ...",
+            "url": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+            "image": "https://hackaday.com/wp-content/uploads/2026/11/1015511790260318277-e1796088596209.png",
+            "publishedAt": "2026-12-02T09:00:00Z"
         },
         {
-            "title": "WhatsApp CEO Kunal Shah puts iPhone users on alert, says update iOS today",
-            "description": "WhatsApp CEO Kunal Shah has warned that your iPhone could be at risk of exposing all your data to hackers. Shah says you must update your iPhone to stay safe.",
-            "url": "https://www.indiatoday.in/technology/news/story/your-iphone-is-at-risk-whatsapp-head-kunal-shah-warns-users-says-update-ios-today-3050842-2026-12-01",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/cred-founder-kunal-shah-232226796-16x9.png?VersionId=rNKk7KvZuhudXcdyHV22JOcNZXz5g.oo",
-            "publishedAt": "2026-12-01T03:11:11Z"
+            "title": "Cyber Monday 2.0 makes Visual Studio Professional 2026 just $20",
+            "description": "Get Microsoft Visual Studio Professional 2026 for $19.97 with a one-time license and integrated AI-assisted development tools.",
+            "url": "https://mashable.com/tech/dec-2-microsoft-visual-studio-professional-2026",
+            "image": "https://helios-i.mashable.com/imagery/articles/05DltCLovLdZrEwpyst5T9C/hero-image.fill.size_1200x675.v1795812666.jpg",
+            "publishedAt": "2026-12-02T09:00:00Z"
         },
         {
-            "title": "Two 200MP Cameras and a Rear Viewfinder",
-            "description": "The Xiaomi 18 Pro brings two 200MP Leica cameras and a rear viewfinder to the Philippines at PhP99,999. Here is what to try first at SM Cyberzone.",
-            "url": "https://www.gadgetpilipinas.net/2026/11/xiaomi-18-pro-camera-cyberzone/",
-            "image": "https://cdn.gadgetpilipinas.net/wp-content/uploads/2026/11/Xiaomi-18-Pro-Max-Review-Philippines-10.webp",
-            "publishedAt": "2026-12-01T03:08:25Z"
+            "title": "Android's strictest security mode gets a three",
+            "description": "The Android update adds a three-hour Advanced Protection pause, expands scam detection, and brings Gemini to Call Screen on Pixel.",
+            "url": "https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
+            "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/02132605/android-security1.webp",
+            "publishedAt": "2026-12-02T08:55:47Z"
         },
         {
-            "title": "The Samsung Galaxy S26 Ultra is now $420 off, close to its lowest price for Cyber Monday",
-            "description": "This offer takes 30% off one of the best Android phones on the market, and you can pick it up for that price in all colors.",
-            "url": "https://www.zdnet.com/tech/samsung-galaxy-s26-ultra-black-friday-cyber-monday-deal/",
-            "image": "https://www.zdnet.com/wp-content/uploads/sites/3/5fdbd334-9c86-4406-ba98-1e197eea8e76.jpg",
-            "publishedAt": "2026-12-01T03:06:45Z"
+            "title": "Google upgrades Android security and scam protection features",
+            "description": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.",
+            "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+            "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/Android_headpic.jpg",
+            "publishedAt": "2026-12-02T08:54:02Z"
         },
         {
-            "title": "Metal foam could make cars much safer in head-on crashes",
-            "description": "US simulations show lightweight composite metal foam in front rails helps a car absorb impact energy and cuts the risk of serious injury in high-speed crashes.",
-            "url": "https://aroundprague.cz/en/news/technology/metal-foam-could-save-lives-in-head-on-crashes",
-            "image": "https://aroundprague.cz/assets/images/resources/66479/cover.jpg",
-            "publishedAt": "2026-12-01T03:06:17Z"
+            "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine",
+            "description": "Decision comes as GameMaker increases availability of its engine's source code and runtime",
+            "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+            "image": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "publishedAt": "2026-12-02T08:50:20Z"
         },
         {
-            "title": "AMD's Next Laptop Chips Surface in Leaks: Ryzen AI 500, a New 'Ryzen AIR' Line and Radeon 900M Graphics",
-            "description": "Leaked model names and benchmark entries point to AMD's Zen 6-based Medusa Point laptop chips arriving as a Ryzen AI 500 series, alongside a\u2026",
-            "url": "https://finance.biggo.com/news/9b87e794-536a-43ce-a11e-4bf74701df2a",
-            "image": "https://img.biggo.com/mTuonlSbVwwh6TBe1Uxvlg5bw_C_DtNd634gsuyh1hc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzliODdlNzk0LTUzNmEtNDNjZS1hMTFlLTRiZjc0NzAxZGYyYV8xNzk2MDk0NTkzX2RlZmF1bHQuanBn.jpg",
-            "publishedAt": "2026-12-01T03:06:00Z"
+            "title": "Maya rolls out mobile check deposits, removing need for bank visits",
+            "description": "Maya customers may no longer need to visit bank branches to deposit checks, as the digital financial services provider has introduced a mobile feature that...",
+            "url": "https://mb.com.ph/2026/12/02/maya-rolls-out-mobile-check-deposits-removing-need-for-bank-visits",
+            "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/02/150698.webp",
+            "publishedAt": "2026-12-02T08:45:49Z"
         }
     ]
 }
