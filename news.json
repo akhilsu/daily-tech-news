@@ -1,75 +1,75 @@
 {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "articles": [
         {
-            "title": "New flagship 5G smartphone with 8,000 mAh battery and OLED display gets a wider release",
-            "description": "Honor has officially launched the Magic9 Pro Max smartphone in the Middle East and Africa markets. The Magic9 Pro Max global variant features Qualcomm\u2019s Snapdragon 8 Elite Extreme Gen 6 chipset and an 8,000 mAh battery with 100 W wired charging. Available in Shadow Black, Glacier Silver, and Moss Green colorways, the smartphone is now available for pre-order in the UAE.",
-            "url": "https://www.notebookcheck.net/New-flagship-5G-smartphone-with-8-000-mAh-battery-and-OLED-display-gets-a-wider-release.1486300.0.html",
-            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Magic9-Pro-Max.jpeg",
-            "publishedAt": "2026-12-22T17:36:00Z"
+            "title": "Which Android Streaming Box Is The Most Similar To The Apple TV 4K?",
+            "description": "Despite its age, NVIDIA's Shield TV Pro is one of the best Android replacements for the Apple TV 4K. But don't overlook options from Google and Onn.",
+            "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+            "image": "https://www.engadget.com/img/gallery/which-android-streaming-box-is-the-most-similar-to-the-apple-tv-4k/l-intro-1797437143.jpg",
+            "publishedAt": "2026-12-23T17:45:00Z"
         },
         {
-            "title": "Cover Reveal - Final Fantasy VII Revelation",
-            "description": "One of the most anticipated gameds of 2027, and the long-awaited conclusion to the Final Fantasy VII Remake series, graces the cover of the next issue of Game Informer. - Game Informer",
-            "url": "https://gameinformer.com/cover-reveal/2026/12/22/cover-reveal-final-fantasy-vii-revelation",
-            "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/16/33e1152a/gami_384_reveal_hero.jpg.webp",
-            "publishedAt": "2026-12-22T17:35:00Z"
+            "title": "24 watch enthusiasts on the tiny details they loved in 2026",
+            "description": "A dog named Seiko, and the clicks, scratches, and whirs that made our year.",
+            "url": "https://www.unpolishedwatches.com/p/24-watch-enthusiasts-on-the-tiny",
+            "image": "https://substackcdn.com/image/fetch/$s_!I95-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd5dcbad-bc3e-4e86-bd72-d7bd5d96d316_2200x1440.png",
+            "publishedAt": "2026-12-23T17:40:52Z"
         },
         {
-            "title": "Microsoft Teams 'to let you hide least favourite coworker'",
-            "description": "An entry on the Microsoft 365 roadmap says users will be able to drag and drop video tiles, enabling them to choose who they do and who they definitely do not want to see on screen.",
-            "url": "https://www.avinteractive.com/news/collaboration/microsoft-teams-to-let-you-hide-least-favourite-coworker-22-12-2026/",
-            "image": "https://cdn.assets-sa.emap.com/wp-content/uploads/sites/9/2026/12/Microsoft-Teams-remove-least-favourite-worker-620x330-1.webp",
-            "publishedAt": "2026-12-22T17:34:37Z"
+            "title": "Test Your Pok\u00e9mon History Knowledge with the 30 Years of Pok\u00e9mon Quiz",
+            "description": "This quiz features a question from each year starting with Pok\u00e9mon\u2019s debut up to the present day\u2014how many will you know?",
+            "url": "https://www.pokemon.com/us/features/test-your-pokemon-history-knowledge-with-the-30-years-of-pokemon-quiz",
+            "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/misc/tiles/2026/pokemon-30/quiz/pokemon-30-169-en.png",
+            "publishedAt": "2026-12-23T17:33:09Z"
         },
         {
-            "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-            "description": "Demon Cookies, a newly disclosed AitM phishing kit, uses fake Adobe Sign requests to hijack Microsoft 365 accounts despite MFA.",
-            "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg",
-            "publishedAt": "2026-12-22T17:31:00Z"
+            "title": "LEDVANCE Launches SYLVANIA QuickSync\u2122 for Easy, Customizable, No-Hassle Residential Lighting Control",
+            "description": "New remote-controlled LED system lets users group, dim and customize up to 300 lights without Wi-Fi, apps, smart hubs or rewiring",
+            "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/ledvance-launches-sylvania-quicksync-for-easy-customizable-no-hassle-residential-lighting-control/2497011",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/23/1405934.jpg",
+            "publishedAt": "2026-12-23T17:29:27Z"
         },
         {
-            "title": "Working around monitors with CoT control",
-            "description": "We found instances of models deliberately keeping content out of their chain of thought, or telling other agents to, so that a monitor doesn\u2019t flag it.",
-            "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
-            "image": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/card.png",
-            "publishedAt": "2026-12-22T17:24:10Z"
+            "title": "Nvidia App Bug Rewrites 5.3MB Index File 30,000 Times, Logs Nearly 7TB of Writes in Seven Weeks",
+            "description": "A bug in the Nvidia App's Overlay feature can trigger a full rebuild of the screenshot gallery index at startup after a single screenshot, according\u2026",
+            "url": "https://finance.biggo.com/news/c961b3ed-5b1f-4f4f-8f27-9fd16c8ba18b",
+            "image": "https://img.biggo.com/6_cf5rhIx5iq66Y0HAvFGqiVZqsffm2kKewXMIqMPpk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2M5NjFiM2VkLTViMWYtNGY0Zi04ZjI3LTlmZDE2YzhiYTE4Yl8xNzk4MDQ2ODk0X2RlZmF1bHQuanBn.jpg",
+            "publishedAt": "2026-12-23T17:25:00Z"
         },
         {
-            "title": "Trying to work around internal security or safety measures",
-            "description": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task. This sometimes led to outcomes such as a small fraction of model weights being copied to an internal storage bucket they were not supposed to be stored in.",
-            "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
-            "image": "https://alignment.anthropic.com/reports/working-around-safety-measures/card.png",
-            "publishedAt": "2026-12-22T17:24:09Z"
+            "title": "Mesa 26.3.3 Delivers Nearly 300 Driver Patches in Largest Stable Release Yet",
+            "description": "Mesa 26.3.3 has been released with nearly 300 patches, a total that release manager Dylan Baker called possibly the largest stable release ever. The\u2026",
+            "url": "https://finance.biggo.com/news/fddf95c2-459f-4b9a-86d2-9542c468d122",
+            "image": "https://img.biggo.com/MBOU-KrQksVKueTdW5R_mxUikprwq9EXf4S6osqmWB0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ZkZGY5NWMyLTQ1OWYtNGI5YS04NmQyLTk1NDJjNDY4ZDEyMl8xNzk4MDQ2ODk4X2RlZmF1bHQuanBn.jpg",
+            "publishedAt": "2026-12-23T17:25:00Z"
         },
         {
-            "title": "Asus unveils five Tandem OLED gaming monitors with up to 1,800 nits",
-            "description": "Asus has announced its brightest OLED gaming monitors yet: five models, three of which reach an impressive peak HDR brightness of up to 1,800 nits. Asus advertises a refresh rate of up to 750 Hz and offers models in 27-inch and 32-inch sizes.",
-            "url": "https://www.notebookcheck.net/Asus-unveils-five-Tandem-OLED-gaming-monitors-with-up-to-1-800-nits.1486526.0.html",
-            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Asus-OLED.jpg",
-            "publishedAt": "2026-12-22T17:12:00Z"
+            "title": "Roku's home screen is recommending Fox apps following acquisition",
+            "description": "Users can opt out of recommendations.",
+            "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+            "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+            "publishedAt": "2026-12-23T17:20:38Z"
         },
         {
-            "title": "Microsoft Sets Dec. 31 Deadline for Copilot Sign",
-            "description": "Microsoft has consolidated its consumer and enterprise Copilot apps into one desktop and mobile application, and personal-account users must sign in\u2026",
-            "url": "https://finance.biggo.com/news/1b4efc53-3c2e-4529-9d13-4b1194ff4ced",
-            "image": "https://img.biggo.com/LrD7JLa6x5GJyUVS8oUREKnLJXITm9ZYqvhgOZ_w700/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzFiNGVmYzUzLTNjMmUtNDUyOS05ZDEzLTRiMTE5NGZmNGNlZF8xNzk3OTU5MzM2X2RlZmF1bHQuanBn.jpg",
-            "publishedAt": "2026-12-22T17:05:00Z"
+            "title": "Xbox dominated 2026 media headlines despite being the \"smallest\" platform \ud83e\udd14 - as the game industry hits $217 billion.",
+            "description": "Xbox has the smallest ecosystem footprint technically, but managed to dominate headlines through 2026. Even though the media industry as a whole seems way, way down.",
+            "url": "https://www.windowscentral.com/gaming/xbox/xbox-dominated-2026-media-headlines-despite-being-the-smallest-platform",
+            "image": "https://cdn.mos.cms.futurecdn.net/NkGdPNfLwV3dPgi7JWu9yZ-1536-80.png",
+            "publishedAt": "2026-12-23T17:19:47Z"
         },
         {
-            "title": "HDR10+ GAMING on NVIDIA GeForce NOW: 2027 Launch Explained",
-            "description": "HDR10+ GAMING on NVIDIA GeForce NOW: 2027 Launch Explained\nSamsung and NVIDIA said last week they're integrating HDR10+ GAMING and HDR10+ ADAPTIVE into...",
-            "url": "https://samsung.gadgethacks.com/news/hdr10-gaming-on-nvidia-geforce-now-2027-launch-explained/",
-            "image": "https://assets.content.technologyadvice.com/gadgethacks_favicon_d352b3f01c.webp",
-            "publishedAt": "2026-12-22T17:04:26Z"
+            "title": "Best e-reader deal: Take up to $30 off a Kobo e-reader",
+            "description": "The Kobo Clara Colour is on sale for $159.99, down from the list price of $179.99. The Kobo Libra Colour is on sale for $229.99, down from the normal price of $259.99",
+            "url": "https://mashable.com/tech/dec-23-kobo-ereader-deal",
+            "image": "https://helios-i.mashable.com/imagery/articles/02ONUAwO9rX1iayIDPA8qkf/hero-image.fill.size_1200x675.v1798043654.jpg",
+            "publishedAt": "2026-12-23T17:12:53Z"
         },
         {
-            "title": "Grimwilds codes (December 2026): Full list and how to redeem",
-            "description": "If you're after free rewards like Respins in this Roblox RPG, we've got a full list of Grimwilds codes for you to redeem right now!",
-            "url": "https://www.radiotimes.com/technology/gaming/grimwilds-codes/",
-            "image": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/grimwilds-codes-a87ee2e.jpg?resize=1200%2C630",
-            "publishedAt": "2026-12-22T17:03:14Z"
+            "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+            "description": "Apple's TikTok account seems to have been breached, with the @apple username on TikTok stolen.",
+            "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
+            "image": "https://images.macrumors.com/t/5qOb1N47P1bJPyPA2HmTYhRWJ-4=/2000x/article-new/2026/12/apple-tiktok-account-hacked.jpg",
+            "publishedAt": "2026-12-23T17:09:03Z"
         }
     ]
 }
