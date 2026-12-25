@@ -1,75 +1,75 @@
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "articles": [
         {
-            "title": "Which Android Streaming Box Is The Most Similar To The Apple TV 4K?",
-            "description": "Despite its age, NVIDIA's Shield TV Pro is one of the best Android replacements for the Apple TV 4K. But don't overlook options from Google and Onn.",
-            "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-            "image": "https://www.engadget.com/img/gallery/which-android-streaming-box-is-the-most-similar-to-the-apple-tv-4k/l-intro-1797437143.jpg",
-            "publishedAt": "2026-12-23T17:45:00Z"
+            "title": "Snapdragon X2 AI slowdown addressed in new Qualcomm graphics driver update",
+            "description": "Qualcomm released updated Adreno graphics drivers for Snapdragon PCs, addressing local AI slowdowns and issues in several games. Daniel explains the findings, ongoing anti-cheat limitations, and more.",
+            "url": "https://tech.yahoo.com/computing/articles/snapdragon-x2-ai-slowdown-addressed-173009055.html",
+            "image": "https://s.yimg.com/lo/mysterio/api/0d4b5477f3f098dfa2ee3dd7d7a62e3eceb9629d10628e8c323244043d32cc92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwindows_central_293%2F0ac8c6d2394f67287bf209e050fe8684.jpg",
+            "publishedAt": "2026-12-24T17:30:09Z"
         },
         {
-            "title": "24 watch enthusiasts on the tiny details they loved in 2026",
-            "description": "A dog named Seiko, and the clicks, scratches, and whirs that made our year.",
-            "url": "https://www.unpolishedwatches.com/p/24-watch-enthusiasts-on-the-tiny",
-            "image": "https://substackcdn.com/image/fetch/$s_!I95-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd5dcbad-bc3e-4e86-bd72-d7bd5d96d316_2200x1440.png",
-            "publishedAt": "2026-12-23T17:40:52Z"
+            "title": "Snapdragon X2 PCs just got a critical driver update that fixes a major local AI slowdown, with gaming improvements too",
+            "description": "Qualcomm's latest Adreno graphics drivers address a Snapdragon X2 local AI performance regression and improve several PC games, although anti-cheat compatibility and installation quirks remain.",
+            "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
+            "image": "https://cdn.mos.cms.futurecdn.net/BNcVdPsECwtSvo822ihhAA-2448-80.jpg",
+            "publishedAt": "2026-12-24T17:30:09Z"
         },
         {
-            "title": "Test Your Pok\u00e9mon History Knowledge with the 30 Years of Pok\u00e9mon Quiz",
-            "description": "This quiz features a question from each year starting with Pok\u00e9mon\u2019s debut up to the present day\u2014how many will you know?",
-            "url": "https://www.pokemon.com/us/features/test-your-pokemon-history-knowledge-with-the-30-years-of-pokemon-quiz",
-            "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/misc/tiles/2026/pokemon-30/quiz/pokemon-30-169-en.png",
-            "publishedAt": "2026-12-23T17:33:09Z"
+            "title": "Seiko unveils new limited-edition 5 Sports automatic inspired by mountain trails",
+            "description": "Seiko\u2019s 5 Sports Mountain Bike Limited Edition (HDB020K1) brings a trail-inspired design to the SKX GMT line with a textured brown dial, a black-and-brown 24-hour bezel, and an additional nylon strap. The automatic GMT is limited to 1,500 numbered pieces and is slated for a January launch.",
+            "url": "https://www.notebookcheck.net/Seiko-unveils-new-limited-edition-5-Sports-automatic-inspired-by-mountain-trails.1486901.0.html",
+            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Seiko-5-Sports-Mountain-Bike-TSG-Exclusive-Limited-Edition-featured.jpg",
+            "publishedAt": "2026-12-24T17:26:00Z"
         },
         {
-            "title": "LEDVANCE Launches SYLVANIA QuickSync\u2122 for Easy, Customizable, No-Hassle Residential Lighting Control",
-            "description": "New remote-controlled LED system lets users group, dim and customize up to 300 lights without Wi-Fi, apps, smart hubs or rewiring",
-            "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/ledvance-launches-sylvania-quicksync-for-easy-customizable-no-hassle-residential-lighting-control/2497011",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/23/1405934.jpg",
-            "publishedAt": "2026-12-23T17:29:27Z"
+            "title": "Qwen API Integration: How to Check Model IDs, Tool Calls, and Usage Limits",
+            "description": "A Qwen integration starts with the model ID used by the GPTProto route, the authentication setup, and the capabilities documented for that model. The qwen api",
+            "url": "https://www.tech-critter.com/qwen-api-integration-how-to-check-model-ids-tool-calls-and-usage-limits/",
+            "image": "https://www.tech-critter.com/wp-content/uploads/2026/12/image-322255c0.webp",
+            "publishedAt": "2026-12-24T17:18:54Z"
         },
         {
-            "title": "Nvidia App Bug Rewrites 5.3MB Index File 30,000 Times, Logs Nearly 7TB of Writes in Seven Weeks",
-            "description": "A bug in the Nvidia App's Overlay feature can trigger a full rebuild of the screenshot gallery index at startup after a single screenshot, according\u2026",
-            "url": "https://finance.biggo.com/news/c961b3ed-5b1f-4f4f-8f27-9fd16c8ba18b",
-            "image": "https://img.biggo.com/6_cf5rhIx5iq66Y0HAvFGqiVZqsffm2kKewXMIqMPpk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2M5NjFiM2VkLTViMWYtNGY0Zi04ZjI3LTlmZDE2YzhiYTE4Yl8xNzk4MDQ2ODk0X2RlZmF1bHQuanBn.jpg",
-            "publishedAt": "2026-12-23T17:25:00Z"
+            "title": "Microsoft to Add Native NVMe Driver to Windows 11, Cutting CPU Overhead and Boosting SSD Speed",
+            "description": "Microsoft is preparing to bring a native NVMe storage stack to consumer Windows 11, removing the legacy SCSI translation layer that has limited SSD\u2026",
+            "url": "https://finance.biggo.com/news/8bd40e2a-7cb1-443c-bcb2-0b47432fcf86",
+            "image": "https://img.biggo.com/5fREpsMICVcu6LLWnF87tywsh13Z5WiNJdpLE6N3bzU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzhiZDQwZTJhLTdjYjEtNDQzYy1iY2IyLTBiNDc0MzJmY2Y4Nl8xNzk4MTMyMTE1X2RlZmF1bHQuanBn.jpg",
+            "publishedAt": "2026-12-24T17:05:00Z"
         },
         {
-            "title": "Mesa 26.3.3 Delivers Nearly 300 Driver Patches in Largest Stable Release Yet",
-            "description": "Mesa 26.3.3 has been released with nearly 300 patches, a total that release manager Dylan Baker called possibly the largest stable release ever. The\u2026",
-            "url": "https://finance.biggo.com/news/fddf95c2-459f-4b9a-86d2-9542c468d122",
-            "image": "https://img.biggo.com/MBOU-KrQksVKueTdW5R_mxUikprwq9EXf4S6osqmWB0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ZkZGY5NWMyLTQ1OWYtNGI5YS04NmQyLTk1NDJjNDY4ZDEyMl8xNzk4MDQ2ODk4X2RlZmF1bHQuanBn.jpg",
-            "publishedAt": "2026-12-23T17:25:00Z"
+            "title": "Things to-do app adds MCP support for ChatGPT and Claude",
+            "description": "Things adds public beta MCP support so ChatGPT, Claude and other AI apps can manage to-dos. Cultured Code's local and cloud servers differ on data access.",
+            "url": "https://emergent.sh/news/things-todo-app-adds-mcp-support",
+            "image": "https://static.emergent.sh/news/articles/things-todo-app-adds-mcp-support-9c51625e4b.webp",
+            "publishedAt": "2026-12-24T17:04:03Z"
         },
         {
-            "title": "Roku's home screen is recommending Fox apps following acquisition",
-            "description": "Users can opt out of recommendations.",
-            "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-            "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
-            "publishedAt": "2026-12-23T17:20:38Z"
+            "title": "Pok\u00e9mon Pokopia issues 3 free downloads but you'll have to move fast to claim",
+            "description": "Pok\u00e9mon Pokopia players can claim three free Mystery Gifts on Nintendo Switch 2 until 12 January, including items to attract rare Dragon-types.",
+            "url": "https://www.gamingbible.com/news/pokemon-pokopia-free-mystery-gifts-how-to-claim-351438-20261224",
+            "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltae6763fcc7b71cd1/6b2d0b5d9d81af7c1bd8202e/pokemon-pokopia-mystery-gift-cover.png",
+            "publishedAt": "2026-12-24T17:00:00Z"
         },
         {
-            "title": "Xbox dominated 2026 media headlines despite being the \"smallest\" platform \ud83e\udd14 - as the game industry hits $217 billion.",
-            "description": "Xbox has the smallest ecosystem footprint technically, but managed to dominate headlines through 2026. Even though the media industry as a whole seems way, way down.",
-            "url": "https://www.windowscentral.com/gaming/xbox/xbox-dominated-2026-media-headlines-despite-being-the-smallest-platform",
-            "image": "https://cdn.mos.cms.futurecdn.net/NkGdPNfLwV3dPgi7JWu9yZ-1536-80.png",
-            "publishedAt": "2026-12-23T17:19:47Z"
+            "title": "New 13.3-inch E Ink tablet launches with a Dragonwing processor, 128GB storage, and over 1,000 free books",
+            "description": "News, Reviews and other Informations about Laptops",
+            "url": "https://www.notebookcheck.net/New-13-3-inch-E-Ink-tablet-launches-with-a-Dragonwing-processor-128GB-storage-and-over-1-000-free-books.1487999.0.html",
+            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Hanvon-M10-Max-featured.jpg",
+            "publishedAt": "2026-12-24T16:55:00Z"
         },
         {
-            "title": "Best e-reader deal: Take up to $30 off a Kobo e-reader",
-            "description": "The Kobo Clara Colour is on sale for $159.99, down from the list price of $179.99. The Kobo Libra Colour is on sale for $229.99, down from the normal price of $259.99",
-            "url": "https://mashable.com/tech/dec-23-kobo-ereader-deal",
-            "image": "https://helios-i.mashable.com/imagery/articles/02ONUAwO9rX1iayIDPA8qkf/hero-image.fill.size_1200x675.v1798043654.jpg",
-            "publishedAt": "2026-12-23T17:12:53Z"
+            "title": "Apply mitigations now for this unpatched Windows SMB bug",
+            "description": "Publicly disclosed, but no known exploitation - yet",
+            "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+            "image": "https://image.theregister.com/5274310.jpg?imageId=5274310&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+            "publishedAt": "2026-12-24T16:48:25Z"
         },
         {
-            "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
-            "description": "Apple's TikTok account seems to have been breached, with the @apple username on TikTok stolen.",
-            "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
-            "image": "https://images.macrumors.com/t/5qOb1N47P1bJPyPA2HmTYhRWJ-4=/2000x/article-new/2026/12/apple-tiktok-account-hacked.jpg",
-            "publishedAt": "2026-12-23T17:09:03Z"
+            "title": "Apple Issues Urgent iPhone Update To Fix \u2018Extremely Sophisticated\u2019 Cyberattack",
+            "description": "Apple has released an urgent security update for iPhones and iPads after discovering a critical vulnerability that may have been exploited",
+            "url": "https://www.tvcnews.tv/apple-issues-urgent-iphone-update-to-fix-extremely-sophisticated-cyberattack/",
+            "image": "https://tvcnews.tv/wp-content/uploads/2026/12/SzZdRSkx.png",
+            "publishedAt": "2026-12-24T16:47:00Z"
         }
     ]
 }
