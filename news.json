@@ -1,75 +1,75 @@
 {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "articles": [
         {
-            "title": "Snapdragon X2 AI slowdown addressed in new Qualcomm graphics driver update",
-            "description": "Qualcomm released updated Adreno graphics drivers for Snapdragon PCs, addressing local AI slowdowns and issues in several games. Daniel explains the findings, ongoing anti-cheat limitations, and more.",
-            "url": "https://tech.yahoo.com/computing/articles/snapdragon-x2-ai-slowdown-addressed-173009055.html",
-            "image": "https://s.yimg.com/lo/mysterio/api/0d4b5477f3f098dfa2ee3dd7d7a62e3eceb9629d10628e8c323244043d32cc92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwindows_central_293%2F0ac8c6d2394f67287bf209e050fe8684.jpg",
-            "publishedAt": "2026-12-24T17:30:09Z"
+            "title": "PCMag loves the OLED MacBook Pro\u2019s screen. Now about that glowing logo",
+            "description": "WIRED details touch gestures, OLED presets and logo customization, with an oddly retro catch: Apple's built-in logo switch requires Terminal.",
+            "url": "https://digg.com/tech/db18vbdu",
+            "image": "https://digg.com/tech/db18vbdu/opengraph-image?d05e320490a96d63",
+            "publishedAt": "2026-12-25T17:28:43Z"
         },
         {
-            "title": "Snapdragon X2 PCs just got a critical driver update that fixes a major local AI slowdown, with gaming improvements too",
-            "description": "Qualcomm's latest Adreno graphics drivers address a Snapdragon X2 local AI performance regression and improve several PC games, although anti-cheat compatibility and installation quirks remain.",
-            "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
-            "image": "https://cdn.mos.cms.futurecdn.net/BNcVdPsECwtSvo822ihhAA-2448-80.jpg",
-            "publishedAt": "2026-12-24T17:30:09Z"
+            "title": "Linux patch reportedly speeds up AMD memory cleanup by deleting 67 lines",
+            "description": "Wccftech reports a Linux 7.5 development-tree cleanup; gains come from specific Zen 4 VM tests, not whole-system benchmarks.",
+            "url": "https://digg.com/tech/pzajf1b6",
+            "image": "https://digg.com/tech/pzajf1b6/opengraph-image?d05e320490a96d63",
+            "publishedAt": "2026-12-25T17:28:42Z"
         },
         {
-            "title": "Seiko unveils new limited-edition 5 Sports automatic inspired by mountain trails",
-            "description": "Seiko\u2019s 5 Sports Mountain Bike Limited Edition (HDB020K1) brings a trail-inspired design to the SKX GMT line with a textured brown dial, a black-and-brown 24-hour bezel, and an additional nylon strap. The automatic GMT is limited to 1,500 numbered pieces and is slated for a January launch.",
-            "url": "https://www.notebookcheck.net/Seiko-unveils-new-limited-edition-5-Sports-automatic-inspired-by-mountain-trails.1486901.0.html",
-            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Seiko-5-Sports-Mountain-Bike-TSG-Exclusive-Limited-Edition-featured.jpg",
-            "publishedAt": "2026-12-24T17:26:00Z"
+            "title": "Sonic Frontiers director recalls calls to end the series. No pressure, then.",
+            "description": "Morio Kishimoto says reaching more players became essential, changing how Sonic Team developed Frontiers and made decisions.",
+            "url": "https://digg.com/gaming/eogza3yv",
+            "image": "https://digg.com/gaming/eogza3yv/opengraph-image?d05e320490a96d63",
+            "publishedAt": "2026-12-25T17:27:24Z"
         },
         {
-            "title": "Qwen API Integration: How to Check Model IDs, Tool Calls, and Usage Limits",
-            "description": "A Qwen integration starts with the model ID used by the GPTProto route, the authentication setup, and the capabilities documented for that model. The qwen api",
-            "url": "https://www.tech-critter.com/qwen-api-integration-how-to-check-model-ids-tool-calls-and-usage-limits/",
-            "image": "https://www.tech-critter.com/wp-content/uploads/2026/12/image-322255c0.webp",
-            "publishedAt": "2026-12-24T17:18:54Z"
+            "title": "Saddle up for the Alexandra Pro Rodeo",
+            "description": "DUST off your akubra and saddle up for the 10th annual Alexandra Pro Rodeo on Saturday, January 9 at the Dame Pattie Menzies Centre, Alexandra.",
+            "url": "https://www.sheppadviser.com.au/saddle-up-for-the-alexandra-pro-rodeo/",
+            "image": "https://www.sheppadviser.com.au/wp-content/uploads/2026/12/AlexRodeo_31596-1200x628.jpg",
+            "publishedAt": "2026-12-25T17:16:00Z"
         },
         {
-            "title": "Microsoft to Add Native NVMe Driver to Windows 11, Cutting CPU Overhead and Boosting SSD Speed",
-            "description": "Microsoft is preparing to bring a native NVMe storage stack to consumer Windows 11, removing the legacy SCSI translation layer that has limited SSD\u2026",
-            "url": "https://finance.biggo.com/news/8bd40e2a-7cb1-443c-bcb2-0b47432fcf86",
-            "image": "https://img.biggo.com/5fREpsMICVcu6LLWnF87tywsh13Z5WiNJdpLE6N3bzU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzhiZDQwZTJhLTdjYjEtNDQzYy1iY2IyLTBiNDc0MzJmY2Y4Nl8xNzk4MTMyMTE1X2RlZmF1bHQuanBn.jpg",
-            "publishedAt": "2026-12-24T17:05:00Z"
+            "title": "PlayStation Portal shown streaming Steam as developer claims jailbreak for latest firmware",
+            "description": "A photo shows Steam's interface on Sony's PlayStation Portal, and the same developer now claims root access on firmware 8.0.0. The code for another jailbreak is already public, but its developer has only verified it on firmware from June 2025.",
+            "url": "https://www.notebookcheck.net/PlayStation-Portal-shown-streaming-Steam-as-developer-claims-jailbreak-for-latest-firmware.1488531.0.html",
+            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/sony-playstation-portal-jailbreak-steam.jpg",
+            "publishedAt": "2026-12-25T17:12:00Z"
         },
         {
-            "title": "Things to-do app adds MCP support for ChatGPT and Claude",
-            "description": "Things adds public beta MCP support so ChatGPT, Claude and other AI apps can manage to-dos. Cultured Code's local and cloud servers differ on data access.",
-            "url": "https://emergent.sh/news/things-todo-app-adds-mcp-support",
-            "image": "https://static.emergent.sh/news/articles/things-todo-app-adds-mcp-support-9c51625e4b.webp",
-            "publishedAt": "2026-12-24T17:04:03Z"
+            "title": "Samsung tests AI app summaries in the Galaxy Store ahead of a likely Galaxy S27 debut",
+            "description": "Samsung is reportedly testing App overview, an AI feature that condenses long Galaxy Store app descriptions into a short sentence and five bullet points.",
+            "url": "https://www.arageek.com/en/samsung-tests-ai-app-summaries-in-the-galaxy-store-ahead-of-a-likely-galaxy-s27-debut",
+            "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-25-1810-galaxy-store-ai.jpg",
+            "publishedAt": "2026-12-25T17:02:19Z"
         },
         {
-            "title": "Pok\u00e9mon Pokopia issues 3 free downloads but you'll have to move fast to claim",
-            "description": "Pok\u00e9mon Pokopia players can claim three free Mystery Gifts on Nintendo Switch 2 until 12 January, including items to attract rare Dragon-types.",
-            "url": "https://www.gamingbible.com/news/pokemon-pokopia-free-mystery-gifts-how-to-claim-351438-20261224",
-            "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltae6763fcc7b71cd1/6b2d0b5d9d81af7c1bd8202e/pokemon-pokopia-mystery-gift-cover.png",
-            "publishedAt": "2026-12-24T17:00:00Z"
+            "title": "James' most anticipated PC games for 2027",
+            "description": "The PC games that deputy editor James is most excited for in 2027, not counting the ones that other RPS staff bagsied first.",
+            "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+            "image": "https://assetsio.gnwcdn.com/most-aniticipated-james.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "publishedAt": "2026-12-25T17:00:00Z"
         },
         {
-            "title": "New 13.3-inch E Ink tablet launches with a Dragonwing processor, 128GB storage, and over 1,000 free books",
-            "description": "News, Reviews and other Informations about Laptops",
-            "url": "https://www.notebookcheck.net/New-13-3-inch-E-Ink-tablet-launches-with-a-Dragonwing-processor-128GB-storage-and-over-1-000-free-books.1487999.0.html",
-            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Hanvon-M10-Max-featured.jpg",
-            "publishedAt": "2026-12-24T16:55:00Z"
+            "title": "Lexar launches SD 9.0 memory cards with PCIe Gen4 interface for AI devices",
+            "description": "Lexar has launched SD 9.0 memory cards in full-size and microSD formats, pairing a faster interface with new security features. The company is also exploring a role for them in AI hardware that goes beyond storing files.",
+            "url": "https://www.notebookcheck.net/Lexar-launches-SD-9-0-memory-cards-with-PCIe-Gen4-interface-for-AI-devices.1488473.0.html",
+            "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lexar-sd-9-0-memory-cards-featured.jpg",
+            "publishedAt": "2026-12-25T16:58:00Z"
         },
         {
-            "title": "Apply mitigations now for this unpatched Windows SMB bug",
-            "description": "Publicly disclosed, but no known exploitation - yet",
-            "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-            "image": "https://image.theregister.com/5274310.jpg?imageId=5274310&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-            "publishedAt": "2026-12-24T16:48:25Z"
+            "title": "Lazarus Deploys Rewritten Backdoor to Decrypt Chrome, Edge Passwords \u00b7 Clash Report",
+            "description": "Gen Digital says Lazarus used a rewritten BLINDINGCAN backdoor and tools that can unlock saved Chrome and Edge passwords on a machine in Japan.",
+            "url": "https://clashreport.com/world/articles/lazarus-deploys-rewritten-backdoor-to-decrypt-chrome-and-edge-passwords-stxyzzp5rpl",
+            "image": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/27dbe6c6-2ca4-434f-8f4f-f8a70c6386b3.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
+            "publishedAt": "2026-12-25T16:54:00Z"
         },
         {
-            "title": "Apple Issues Urgent iPhone Update To Fix \u2018Extremely Sophisticated\u2019 Cyberattack",
-            "description": "Apple has released an urgent security update for iPhones and iPads after discovering a critical vulnerability that may have been exploited",
-            "url": "https://www.tvcnews.tv/apple-issues-urgent-iphone-update-to-fix-extremely-sophisticated-cyberattack/",
-            "image": "https://tvcnews.tv/wp-content/uploads/2026/12/SzZdRSkx.png",
-            "publishedAt": "2026-12-24T16:47:00Z"
+            "title": "\u2018The body is a machine\u2019: Angela Rippon, 82, on the 3 longevity habits she swears by to stay energised",
+            "description": "Angela Rippon, 82, shares the three habits helping her stay fit and flexible \u2013 from dancing regularly to eating well.",
+            "url": "https://www.womenshealthmag.com/uk/health/a74780019/angela-rippon-longevity/",
+            "image": "https://hips.hearstapps.com/hmg-prod/images/6c109091-a3b8-489c-a025-aaf2b5765302.jpg?crop=1.00xw:0.359xh;0,0.0310xh&resize=1200:*",
+            "publishedAt": "2026-12-25T16:38:18Z"
         }
     ]
 }
